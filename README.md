@@ -86,6 +86,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [SEC EDGAR Database](https://www.sec.gov/edgar.shtml) – U.S. corporate financial filings.
 - [Companies House (UK)](https://www.gov.uk/government/organisations/companies-house) – UK company registration and filings.
 - [Kausate](https://kausate.com/) – Real-time company data API connected to official company registers worldwide.
+- [AI Data Licensing Deals](https://origindatapartners.com/guides/ai-data-licensing-deals) – Tracker and open dataset (CC BY 4.0) of publicly reported AI data licensing deals, with parties, dates, reported values and source links.
 
 ## Civic & Political Data
 
